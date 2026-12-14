@@ -4,7 +4,7 @@
 - [x] Watched/read the weekly content
 - [x] Completed hands-on labs
 - [x] Added screenshots or proof
-- [ ] Posted on LinkedIn
+- [x] Posted on LinkedIn
 - [x] Cleaned up AWS resources
 
 ## What I Built
@@ -18,4 +18,4 @@ Understood the AWS Shared Responsibility Model (AWS secures *of* the cloud vs. c
 - `screenshots/billing-budget.png` — AWS Budget billing alert configured
 
 ## LinkedIn Post
-[Add LinkedIn Post URL after publishing]
+[[Add LinkedIn Post URL after publishing]](https://lnkd.in/p/dUSxzkab)
