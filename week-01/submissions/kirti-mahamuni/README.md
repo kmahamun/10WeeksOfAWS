@@ -18,4 +18,4 @@ Understood the AWS Shared Responsibility Model (AWS secures *of* the cloud vs. c
 - `screenshots/billing-budget.png` — AWS Budget billing alert configured
 
 ## LinkedIn Post
-[[CLick here for LinkedIn post]](https://lnkd.in/p/dUSxzkab)
+[Click here](https://lnkd.in/p/dUSxzkab)
