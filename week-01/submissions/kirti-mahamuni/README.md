@@ -18,4 +18,4 @@ Understood the AWS Shared Responsibility Model (AWS secures *of* the cloud vs. c
 - `screenshots/billing-budget.png` — AWS Budget billing alert configured
 
 ## LinkedIn Post
-[[Add LinkedIn Post URL after publishing]](https://lnkd.in/p/dUSxzkab)
+[[CLick here for LinkedIn post]](https://lnkd.in/p/dUSxzkab)
