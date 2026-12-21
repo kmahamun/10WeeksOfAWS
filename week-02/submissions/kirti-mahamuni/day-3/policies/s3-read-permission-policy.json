@@ -5,13 +5,13 @@
       "Sid": "ListOneBucket",
       "Effect": "Allow",
       "Action": "s3:ListBucket",
-      "Resource": "arn:aws:s3:::YOUR-BUCKET-NAME"
+      "Resource": "arn:aws:s3:::kirti-week2-day3-role-test-2026"
     },
     {
       "Sid": "ReadObjectsInOneBucket",
       "Effect": "Allow",
       "Action": "s3:GetObject",
-      "Resource": "arn:aws:s3:::YOUR-BUCKET-NAME/*"
+      "Resource": "arn:aws:s3:::kirti-week2-day3-role-test-2026/*"
     }
   ]
 }
