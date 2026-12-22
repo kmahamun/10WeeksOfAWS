@@ -34,4 +34,4 @@ No blocker.
 Terminated the test EC2 instance, emptied and deleted the test S3 bucket, and deleted `Week2Day3EC2S3ReadRole` (along with its inline policy and instance profile).
 
 ## LinkedIn Post
-[Add Day 3 / Week 2 LinkedIn Post URL]
+[LinkedIn Post URL](https://lnkd.in/p/ddAegnbk)
