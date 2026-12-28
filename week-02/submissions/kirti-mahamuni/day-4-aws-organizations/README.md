@@ -52,4 +52,4 @@ Kirti Mahamuni
 - Signed out of the IAM Identity Center access portal and closed the incognito session.
 
 ## LinkedIn Post
-[Day 4 LinkedIn Post URL]https://lnkd.in/p/dt9eQsYT
+https://lnkd.in/p/dt9eQsYT
